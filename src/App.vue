@@ -1,6 +1,6 @@
 <script setup>
 import { ref, onMounted } from 'vue'
-
+import HeroScene from './components/HeroScene.vue'
 const API_URL = import.meta.env.VITE_API_URL
 const moments = ref([])
 const loading = ref(true)
@@ -21,6 +21,7 @@ onMounted(async () => {
 
 <template>
   <main>
+    <HeroScene />
     <h1>THE NUMBER 9</h1>
 
     <p v-if="loading">Momenten laden...</p>
